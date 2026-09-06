@@ -16,6 +16,8 @@ npm run dev     # http://localhost:3000
 Sem `.env.local` o app abre em **modo demonstração**: o painel carrega um conjunto de dados de exemplo
 (30 dias de vendas, investimento e tráfego) e nada é gravado.
 
+Para publicar (Vercel, VPS, Railway), veja [DEPLOY.md](./DEPLOY.md).
+
 ## Ligando o banco
 
 1. Crie um projeto no Supabase e rode `supabase/schema.sql` no SQL Editor.
